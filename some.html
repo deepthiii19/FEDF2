@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Functions</title>
+</head>
+<body>
+    <script>
+        
+        function db_func1() {
+            document.write("We are discussing functions in JavaScript<br>");
+        }
+        db_func1();
+
+       
+        function db_func2() {
+            return "We are discussing functions in JavaScript (with return)<br>";
+        }
+        let msg1 = db_func2();
+        document.write(msg1);
+
+       
+        function db_func3(param1) {
+            document.write(`We are discussing functions in JavaScript: ${param1}<br>`);
+        }
+        db_func3("ASYNCHRONOUS CALLS");
+
+        function db_func4(param1) {
+            return `We are discussing functions in JavaScript: ${param1}<br>`;
+        }
+        let msg2 = db_func4("CALLBACK FUNCTIONS");
+        document.write(msg2);
+
+        let arrow1 = () => {
+            document.write("We are using Arrow Functions<br>");
+        };
+        arrow1();
+
+        let arrow2 = () => {
+            return "Arrow Function with return<br>";
+        };
+        document.write(arrow2());
+
+        
+        let arrow3 = (name) => {
+            document.write(`Hello ${name}, this is an Arrow Function!<br>`);
+        };
+        arrow3("Deepthi");
+
+        
+        let arrow4 = (topic) => `Arrow Function Topic: ${topic}<br>`;
+        document.write(arrow4("Promises"));
+    </script>
+</body>
+</html>
